@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59328.5,
-    "volume_usd_24h": 168746974.59,
+    "price_usd": 59424.8,
+    "volume_usd_24h": 165227495.77,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1643.28,
-    "volume_usd_24h": 26753295.39,
+    "price_usd": 1647.25,
+    "volume_usd_24h": 27126507.16,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 712.21,
-    "volume_usd_24h": 13955920.91,
-    "spread_percent": 0.045
+    "price_usd": 721.9,
+    "volume_usd_24h": 14084751.66,
+    "spread_percent": 0.025
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.93523,
-    "volume_usd_24h": 11995288.45,
-    "spread_percent": 0.001
+    "price_usd": 0.93812,
+    "volume_usd_24h": 11066088.49,
+    "spread_percent": 0.004
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 70.15,
-    "volume_usd_24h": 10753912.64,
+    "price_usd": 70.45,
+    "volume_usd_24h": 10440771.14,
     "spread_percent": 0.014
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 61.95,
-    "volume_usd_24h": 8073585.16,
-    "spread_percent": 0.032
+    "price_usd": 62.5,
+    "volume_usd_24h": 7928667.68,
+    "spread_percent": 0.016
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 416.21,
-    "volume_usd_24h": 7613372.33,
-    "spread_percent": 0.142
+    "price_usd": 427.5,
+    "volume_usd_24h": 7840738.74,
+    "spread_percent": 0.346
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 180.631,
-    "volume_usd_24h": 5434676.5,
-    "spread_percent": 0.028
+    "price_usd": 181.3182,
+    "volume_usd_24h": 5505032.27,
+    "spread_percent": 0.061
   },
   {
     "coin": "SOFID/USD",
     "price_usd": 0.99972,
-    "volume_usd_24h": 4142001.38,
+    "volume_usd_24h": 4042001.55,
     "spread_percent": 0.005
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 43.61,
-    "volume_usd_24h": 3707376.19,
-    "spread_percent": 0.023
+    "coin": "NEAR/USD",
+    "price_usd": 2.9451,
+    "volume_usd_24h": 3692061.37,
+    "spread_percent": 0.027
   }
 ]
