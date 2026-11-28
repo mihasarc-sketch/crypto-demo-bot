@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59424.8,
-    "volume_usd_24h": 165227495.77,
+    "price_usd": 59296.0,
+    "volume_usd_24h": 164776879.31,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1647.25,
-    "volume_usd_24h": 27126507.16,
+    "price_usd": 1645.62,
+    "volume_usd_24h": 26661951.39,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 721.9,
-    "volume_usd_24h": 14084751.66,
-    "spread_percent": 0.025
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.93812,
-    "volume_usd_24h": 11066088.49,
-    "spread_percent": 0.004
+    "price_usd": 719.0,
+    "volume_usd_24h": 13920627.32,
+    "spread_percent": 0.039
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 70.45,
-    "volume_usd_24h": 10440771.14,
+    "price_usd": 70.49,
+    "volume_usd_24h": 10455229.13,
     "spread_percent": 0.014
+  },
+  {
+    "coin": "XRP/USD",
+    "price_usd": 0.937,
+    "volume_usd_24h": 10221708.59,
+    "spread_percent": 0.001
   },
   {
     "coin": "HYPE/USD",
     "price_usd": 62.5,
-    "volume_usd_24h": 7928667.68,
-    "spread_percent": 0.016
+    "volume_usd_24h": 7988911.88,
+    "spread_percent": 0.032
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 427.5,
-    "volume_usd_24h": 7840738.74,
-    "spread_percent": 0.346
+    "price_usd": 419.0,
+    "volume_usd_24h": 7745305.89,
+    "spread_percent": 0.138
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 181.3182,
-    "volume_usd_24h": 5505032.27,
-    "spread_percent": 0.061
+    "price_usd": 180.8481,
+    "volume_usd_24h": 5359411.46,
+    "spread_percent": 0.051
   },
   {
     "coin": "SOFID/USD",
     "price_usd": 0.99972,
-    "volume_usd_24h": 4042001.55,
+    "volume_usd_24h": 4042010.75,
     "spread_percent": 0.005
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.9451,
-    "volume_usd_24h": 3692061.37,
-    "spread_percent": 0.027
+    "price_usd": 2.9308,
+    "volume_usd_24h": 3638301.02,
+    "spread_percent": 0.034
   }
 ]
