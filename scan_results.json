@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 58940.8,
-    "volume_usd_24h": 125206092.42,
+    "price_usd": 59653.4,
+    "volume_usd_24h": 138849235.74,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1633.61,
-    "volume_usd_24h": 28512806.4,
+    "price_usd": 1654.53,
+    "volume_usd_24h": 33473498.81,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 718.33,
-    "volume_usd_24h": 16184443.09,
-    "spread_percent": 0.047
+    "price_usd": 728.33,
+    "volume_usd_24h": 17359046.01,
+    "spread_percent": 0.015
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 70.57,
-    "volume_usd_24h": 12217150.2,
+    "price_usd": 71.69,
+    "volume_usd_24h": 13634847.06,
     "spread_percent": 0.014
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 63.01,
-    "volume_usd_24h": 11656234.62,
-    "spread_percent": 0.032
+    "price_usd": 63.64,
+    "volume_usd_24h": 12238937.54,
+    "spread_percent": 0.016
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.92604,
-    "volume_usd_24h": 9223197.13,
-    "spread_percent": 0.003
+    "price_usd": 0.94106,
+    "volume_usd_24h": 10746922.42,
+    "spread_percent": 0.014
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 425.22,
-    "volume_usd_24h": 6959059.34,
-    "spread_percent": 0.183
+    "price_usd": 426.58,
+    "volume_usd_24h": 6983319.25,
+    "spread_percent": 0.063
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.9229,
-    "volume_usd_24h": 5051704.55,
+    "price_usd": 2.9637,
+    "volume_usd_24h": 5066407.78,
     "spread_percent": 0.044
   },
   {
     "coin": "NIGHT/USD",
-    "price_usd": 0.05339,
-    "volume_usd_24h": 4461929.17,
-    "spread_percent": 0.131
+    "price_usd": 0.05363,
+    "volume_usd_24h": 4374869.91,
+    "spread_percent": 0.019
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 179.7779,
-    "volume_usd_24h": 2841696.05,
-    "spread_percent": 0.044
+    "price_usd": 182.6894,
+    "volume_usd_24h": 3183608.3,
+    "spread_percent": 0.021
   }
 ]
