@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59357.2,
-    "volume_usd_24h": 137093690.14,
+    "price_usd": 59474.2,
+    "volume_usd_24h": 105120230.64,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1644.52,
-    "volume_usd_24h": 25135695.07,
+    "price_usd": 1649.31,
+    "volume_usd_24h": 22171168.31,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 726.47,
-    "volume_usd_24h": 12094781.22,
-    "spread_percent": 0.033
+    "price_usd": 719.88,
+    "volume_usd_24h": 13928341.87,
+    "spread_percent": 0.006
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 70.5,
-    "volume_usd_24h": 9255215.64,
+    "price_usd": 70.8,
+    "volume_usd_24h": 9104732.27,
     "spread_percent": 0.014
   },
   {
-    "coin": "XRP/USD",
-    "price_usd": 0.93275,
-    "volume_usd_24h": 8435187.27,
-    "spread_percent": 0.001
-  },
-  {
     "coin": "HYPE/USD",
-    "price_usd": 62.36,
-    "volume_usd_24h": 8292110.39,
-    "spread_percent": 0.032
+    "price_usd": 62.9,
+    "volume_usd_24h": 8543045.7,
+    "spread_percent": 0.016
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 418.33,
-    "volume_usd_24h": 7967394.35,
-    "spread_percent": 0.072
+    "price_usd": 418.04,
+    "volume_usd_24h": 7775892.77,
+    "spread_percent": 0.12
+  },
+  {
+    "coin": "XRP/USD",
+    "price_usd": 0.93155,
+    "volume_usd_24h": 7442233.81,
+    "spread_percent": 0.001
   },
   {
     "coin": "NIGHT/USD",
-    "price_usd": 0.0567,
-    "volume_usd_24h": 4543485.36,
-    "spread_percent": 0.071
+    "price_usd": 0.05577,
+    "volume_usd_24h": 4836032.4,
+    "spread_percent": 0.072
   },
   {
     "coin": "SOFID/USD",
     "price_usd": 0.99972,
-    "volume_usd_24h": 3916490.2,
+    "volume_usd_24h": 3661718.29,
     "spread_percent": 0.005
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.94,
-    "volume_usd_24h": 3155282.08,
-    "spread_percent": 0.024
+    "price_usd": 2.937,
+    "volume_usd_24h": 2872888.84,
+    "spread_percent": 0.02
   }
 ]
