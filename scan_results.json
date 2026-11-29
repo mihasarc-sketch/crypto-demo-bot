@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 60410.4,
-    "volume_usd_24h": 179826033.74,
+    "price_usd": 60187.7,
+    "volume_usd_24h": 178889337.54,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1667.1,
-    "volume_usd_24h": 47111556.84,
+    "price_usd": 1663.52,
+    "volume_usd_24h": 48577868.27,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 754.88,
-    "volume_usd_24h": 21343844.17,
-    "spread_percent": 0.024
+    "price_usd": 744.96,
+    "volume_usd_24h": 21091001.48,
+    "spread_percent": 0.027
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 65.72,
-    "volume_usd_24h": 14899331.92,
-    "spread_percent": 0.015
+    "price_usd": 65.38,
+    "volume_usd_24h": 14844498.56,
+    "spread_percent": 0.031
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 72.21,
-    "volume_usd_24h": 14349808.94,
+    "price_usd": 71.88,
+    "volume_usd_24h": 14130091.43,
     "spread_percent": 0.014
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.94787,
-    "volume_usd_24h": 12043203.88,
+    "price_usd": 0.94365,
+    "volume_usd_24h": 12063531.72,
     "spread_percent": 0.001
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.9965,
-    "volume_usd_24h": 5690149.64,
-    "spread_percent": 0.033
+    "price_usd": 2.9879,
+    "volume_usd_24h": 5658019.73,
+    "spread_percent": 0.037
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 406.14,
-    "volume_usd_24h": 5004099.03,
-    "spread_percent": 0.177
+    "price_usd": 404.9,
+    "volume_usd_24h": 4691546.27,
+    "spread_percent": 0.133
   },
   {
     "coin": "NIGHT/USD",
-    "price_usd": 0.05526,
-    "volume_usd_24h": 4507474.58,
-    "spread_percent": 0.072
+    "price_usd": 0.05501,
+    "volume_usd_24h": 4570581.9,
+    "spread_percent": 0.055
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 186.9315,
-    "volume_usd_24h": 3603198.92,
-    "spread_percent": 0.063
+    "price_usd": 186.1216,
+    "volume_usd_24h": 3631505.58,
+    "spread_percent": 0.076
   }
 ]
