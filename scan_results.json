@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59481.3,
-    "volume_usd_24h": 289961021.27,
+    "price_usd": 59571.3,
+    "volume_usd_24h": 293846009.03,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1656.94,
-    "volume_usd_24h": 61443807.95,
-    "spread_percent": 0.001
+    "price_usd": 1660.5,
+    "volume_usd_24h": 59051157.57,
+    "spread_percent": 0.011
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 752.29,
-    "volume_usd_24h": 19798978.43,
-    "spread_percent": 0.027
+    "price_usd": 759.86,
+    "volume_usd_24h": 20224987.02,
+    "spread_percent": 0.028
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 71.5,
-    "volume_usd_24h": 17953921.94,
+    "price_usd": 71.56,
+    "volume_usd_24h": 16754729.22,
     "spread_percent": 0.014
   },
   {
-    "coin": "HYPE/USD",
-    "price_usd": 66.43,
-    "volume_usd_24h": 16380583.7,
-    "spread_percent": 0.015
-  },
-  {
     "coin": "XRP/USD",
-    "price_usd": 0.94012,
-    "volume_usd_24h": 15508666.96,
+    "price_usd": 0.94084,
+    "volume_usd_24h": 16126879.57,
     "spread_percent": 0.001
   },
   {
-    "coin": "NEAR/USD",
-    "price_usd": 2.9922,
-    "volume_usd_24h": 6116805.64,
-    "spread_percent": 0.053
-  },
-  {
-    "coin": "XMR/USD",
-    "price_usd": 386.6,
-    "volume_usd_24h": 5289778.9,
-    "spread_percent": 0.127
-  },
-  {
-    "coin": "SUI/USD",
-    "price_usd": 0.6547,
-    "volume_usd_24h": 4189838.9,
+    "coin": "HYPE/USD",
+    "price_usd": 66.23,
+    "volume_usd_24h": 15200563.49,
     "spread_percent": 0.015
   },
   {
-    "coin": "TAO/USD",
-    "price_usd": 184.1369,
-    "volume_usd_24h": 3831610.02,
-    "spread_percent": 0.089
+    "coin": "XMR/USD",
+    "price_usd": 386.2,
+    "volume_usd_24h": 5413669.4,
+    "spread_percent": 0.448
+  },
+  {
+    "coin": "NEAR/USD",
+    "price_usd": 3.0137,
+    "volume_usd_24h": 4585360.83,
+    "spread_percent": 0.003
+  },
+  {
+    "coin": "SUI/USD",
+    "price_usd": 0.6574,
+    "volume_usd_24h": 4075638.71,
+    "spread_percent": 0.015
+  },
+  {
+    "coin": "XDG/USD",
+    "price_usd": 0.0582846,
+    "volume_usd_24h": 3912021.01,
+    "spread_percent": 0.0
   }
 ]
