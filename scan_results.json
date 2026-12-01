@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59324.0,
-    "volume_usd_24h": 382670562.41,
+    "price_usd": 60453.2,
+    "volume_usd_24h": 420898745.51,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1657.02,
-    "volume_usd_24h": 71228284.44,
+    "price_usd": 1702.43,
+    "volume_usd_24h": 79055834.64,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 823.17,
-    "volume_usd_24h": 29583073.74,
-    "spread_percent": 0.032
+    "price_usd": 848.42,
+    "volume_usd_24h": 32956519.34,
+    "spread_percent": 0.048
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.937,
-    "volume_usd_24h": 18244312.02,
+    "price_usd": 0.95493,
+    "volume_usd_24h": 20664603.04,
     "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 72.06,
-    "volume_usd_24h": 16226226.8,
-    "spread_percent": 0.014
+    "price_usd": 73.81,
+    "volume_usd_24h": 18649315.04,
+    "spread_percent": 0.027
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 66.88,
-    "volume_usd_24h": 16208732.18,
-    "spread_percent": 0.03
+    "price_usd": 69.32,
+    "volume_usd_24h": 16981678.23,
+    "spread_percent": 0.014
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 3.0858,
-    "volume_usd_24h": 6715143.67,
-    "spread_percent": 0.036
+    "price_usd": 3.3347,
+    "volume_usd_24h": 8556745.65,
+    "spread_percent": 0.057
   },
   {
     "coin": "USDG/USD",
-    "price_usd": 0.9999,
-    "volume_usd_24h": 6377318.26,
+    "price_usd": 1.0,
+    "volume_usd_24h": 6195563.69,
     "spread_percent": 0.01
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 392.0,
-    "volume_usd_24h": 6197110.6,
-    "spread_percent": 0.056
+    "price_usd": 389.87,
+    "volume_usd_24h": 6145859.66,
+    "spread_percent": 0.036
   },
   {
     "coin": "SUI/USD",
-    "price_usd": 0.6657,
-    "volume_usd_24h": 4078102.51,
-    "spread_percent": 0.03
+    "price_usd": 0.6847,
+    "volume_usd_24h": 4804572.87,
+    "spread_percent": 0.029
   }
 ]
