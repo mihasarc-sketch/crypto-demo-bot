@@ -10,7 +10,8 @@
       "take_profit_pct": 0.06,
       "peak_price": 1704.9520499999999,
       "profit_lock_active": false,
-      "opened_at": "2026-12-01T04:05:29.045393+00:00"
+      "opened_at": "2026-12-01T04:05:29.045393+00:00",
+      "last_price": 1704.1
     },
     "XRP": {
       "entry": 0.95643798,
@@ -21,7 +22,8 @@
       "take_profit_pct": 0.06,
       "peak_price": 0.95643798,
       "profit_lock_active": false,
-      "opened_at": "2026-12-01T04:05:29.405728+00:00"
+      "opened_at": "2026-12-01T04:05:29.405728+00:00",
+      "last_price": 0.95596
     }
   },
   "trades": [
@@ -612,7 +614,7 @@
   },
   "realized": -38.37423591545243,
   "invested": 0,
-  "updated": "2026-12-01T04:05:31.003324+00:00",
+  "updated": "2026-12-01T06:28:21.616328+00:00",
   "signals": {
     "BTC": {
       "price": 60490.8,
@@ -625,9 +627,9 @@
       "volume_ratio": 1.54,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:28.822453+00:00",
+      "updated": "2026-12-01T06:28:20.453304+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "ETH": {
       "price": 1704.1,
@@ -640,9 +642,9 @@
       "volume_ratio": 1.58,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.045366+00:00",
-      "decision": "BUY",
-      "reason": "Momentum-Ausbruch + Volumen 1.58x Durchschnitt; EMA50 steigend; RSI 48-68"
+      "updated": "2026-12-01T06:28:20.558687+00:00",
+      "decision": "WAIT",
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "SOL": {
       "price": 73.85,
@@ -655,9 +657,9 @@
       "volume_ratio": 1.9,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.232544+00:00",
+      "updated": "2026-12-01T06:28:20.676840+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "XRP": {
       "price": 0.95596,
@@ -670,9 +672,9 @@
       "volume_ratio": 2.0,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.405700+00:00",
-      "decision": "BUY",
-      "reason": "Momentum-Ausbruch + Volumen 2.00x Durchschnitt; EMA50 steigend; RSI 48-68"
+      "updated": "2026-12-01T06:28:20.790798+00:00",
+      "decision": "WAIT",
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "ADA": {
       "price": 0.151484,
@@ -685,9 +687,9 @@
       "volume_ratio": 1.55,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.597710+00:00",
+      "updated": "2026-12-01T06:28:20.896199+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "DOGE": {
       "price": 0.0603504,
@@ -700,9 +702,9 @@
       "volume_ratio": 0.86,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.797198+00:00",
+      "updated": "2026-12-01T06:28:20.999940+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "LINK": {
       "price": 9.40198,
@@ -715,9 +717,9 @@
       "volume_ratio": 0.74,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:29.983166+00:00",
+      "updated": "2026-12-01T06:28:21.118340+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "AVAX": {
       "price": 6.689,
@@ -730,9 +732,9 @@
       "volume_ratio": 0.65,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:30.162909+00:00",
+      "updated": "2026-12-01T06:28:21.224597+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "LTC": {
       "price": 44.26,
@@ -745,9 +747,9 @@
       "volume_ratio": 0.49,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:30.381318+00:00",
+      "updated": "2026-12-01T06:28:21.341040+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "DOT": {
       "price": 0.6791,
@@ -760,9 +762,9 @@
       "volume_ratio": 1.36,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:30.574239+00:00",
-      "decision": "SELL",
-      "reason": "Bollinger-Mittelband erreicht"
+      "updated": "2026-12-01T06:28:21.370004+00:00",
+      "decision": "WAIT",
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "GOLD": {
       "price": 3640.56,
@@ -775,9 +777,9 @@
       "volume_ratio": 3.95,
       "trend_up": false,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:30.791819+00:00",
+      "updated": "2026-12-01T06:28:21.498155+00:00",
       "decision": "WAIT",
-      "reason": "RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "SILVER": {
       "price": 43.5854,
@@ -790,9 +792,9 @@
       "volume_ratio": 1.59,
       "trend_up": true,
       "candle_time": "1796083200",
-      "updated": "2026-12-01T04:05:31.003170+00:00",
+      "updated": "2026-12-01T06:28:21.616179+00:00",
       "decision": "WAIT",
-      "reason": "RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     }
   },
   "last_candle": {

@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 60453.2,
-    "volume_usd_24h": 420898745.51,
+    "price_usd": 60294.5,
+    "volume_usd_24h": 424745839.22,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1702.43,
-    "volume_usd_24h": 79055834.64,
+    "price_usd": 1694.45,
+    "volume_usd_24h": 77393815.82,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 848.42,
-    "volume_usd_24h": 32956519.34,
-    "spread_percent": 0.048
+    "price_usd": 840.32,
+    "volume_usd_24h": 33531018.97,
+    "spread_percent": 0.05
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.95493,
-    "volume_usd_24h": 20664603.04,
-    "spread_percent": 0.001
+    "price_usd": 0.94931,
+    "volume_usd_24h": 20756786.83,
+    "spread_percent": 0.006
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 73.81,
-    "volume_usd_24h": 18649315.04,
-    "spread_percent": 0.027
-  },
-  {
-    "coin": "HYPE/USD",
-    "price_usd": 69.32,
-    "volume_usd_24h": 16981678.23,
+    "price_usd": 72.99,
+    "volume_usd_24h": 20413951.54,
     "spread_percent": 0.014
   },
   {
+    "coin": "HYPE/USD",
+    "price_usd": 68.76,
+    "volume_usd_24h": 17070775.67,
+    "spread_percent": 0.015
+  },
+  {
     "coin": "NEAR/USD",
-    "price_usd": 3.3347,
-    "volume_usd_24h": 8556745.65,
-    "spread_percent": 0.057
+    "price_usd": 3.25,
+    "volume_usd_24h": 8226059.71,
+    "spread_percent": 0.031
   },
   {
     "coin": "USDG/USD",
     "price_usd": 1.0,
-    "volume_usd_24h": 6195563.69,
+    "volume_usd_24h": 6891892.13,
     "spread_percent": 0.01
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 389.87,
-    "volume_usd_24h": 6145859.66,
-    "spread_percent": 0.036
+    "price_usd": 392.24,
+    "volume_usd_24h": 5550310.62,
+    "spread_percent": 0.064
   },
   {
     "coin": "SUI/USD",
-    "price_usd": 0.6847,
-    "volume_usd_24h": 4804572.87,
-    "spread_percent": 0.029
+    "price_usd": 0.675,
+    "volume_usd_24h": 4684000.71,
+    "spread_percent": 0.015
   }
 ]
