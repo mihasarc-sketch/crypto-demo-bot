@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 59616.6,
-    "volume_usd_24h": 211537818.38,
+    "price_usd": 59527.5,
+    "volume_usd_24h": 207839536.45,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1668.58,
-    "volume_usd_24h": 64106150.62,
-    "spread_percent": 0.003
+    "price_usd": 1668.46,
+    "volume_usd_24h": 59001282.91,
+    "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 788.16,
-    "volume_usd_24h": 30889185.01,
-    "spread_percent": 0.044
+    "price_usd": 787.25,
+    "volume_usd_24h": 28250981.83,
+    "spread_percent": 0.052
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.93667,
-    "volume_usd_24h": 19245371.66,
-    "spread_percent": 0.022
-  },
-  {
-    "coin": "SOL/USD",
-    "price_usd": 72.3,
-    "volume_usd_24h": 13605760.8,
-    "spread_percent": 0.014
+    "price_usd": 0.93765,
+    "volume_usd_24h": 17366338.12,
+    "spread_percent": 0.003
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 66.37,
-    "volume_usd_24h": 12825798.5,
-    "spread_percent": 0.015
+    "price_usd": 66.54,
+    "volume_usd_24h": 15523256.66,
+    "spread_percent": 0.03
+  },
+  {
+    "coin": "SOL/USD",
+    "price_usd": 72.29,
+    "volume_usd_24h": 13921526.09,
+    "spread_percent": 0.014
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 3.107,
-    "volume_usd_24h": 6521104.83,
-    "spread_percent": 0.035
+    "price_usd": 3.1021,
+    "volume_usd_24h": 5297510.46,
+    "spread_percent": 0.032
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 383.52,
-    "volume_usd_24h": 4502447.99,
-    "spread_percent": 0.089
+    "price_usd": 383.11,
+    "volume_usd_24h": 4135225.99,
+    "spread_percent": 0.037
   },
   {
     "coin": "XLM/USD",
-    "price_usd": 0.122622,
-    "volume_usd_24h": 3493900.72,
-    "spread_percent": 0.024
+    "price_usd": 0.122596,
+    "volume_usd_24h": 3556942.54,
+    "spread_percent": 0.001
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 42.41,
-    "volume_usd_24h": 2995000.25,
-    "spread_percent": 0.024
+    "coin": "FIGHT/USD",
+    "price_usd": 0.02555,
+    "volume_usd_24h": 3040207.24,
+    "spread_percent": 0.509
   }
 ]
