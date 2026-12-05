@@ -607,7 +607,7 @@
   },
   "realized": -39.268686962932506,
   "invested": 0,
-  "updated": "2026-12-05T06:04:40.010442+00:00",
+  "updated": "2026-12-05T07:20:14.660153+00:00",
   "signals": {
     "BTC": {
       "price": 44072.4,
@@ -620,7 +620,7 @@
       "volume_ratio": 2.09,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:38.577479+00:00",
+      "updated": "2026-12-05T07:20:11.699020+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -635,7 +635,7 @@
       "volume_ratio": 1.22,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:38.712534+00:00",
+      "updated": "2026-12-05T07:20:11.918842+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -650,7 +650,7 @@
       "volume_ratio": 1.82,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:38.785814+00:00",
+      "updated": "2026-12-05T07:20:12.130280+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -665,7 +665,7 @@
       "volume_ratio": 1.69,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:38.903500+00:00",
+      "updated": "2026-12-05T07:20:12.321693+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -680,7 +680,7 @@
       "volume_ratio": 3.58,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.040239+00:00",
+      "updated": "2026-12-05T07:20:12.841735+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -695,7 +695,7 @@
       "volume_ratio": 1.7,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.179731+00:00",
+      "updated": "2026-12-05T07:20:13.048195+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -710,7 +710,7 @@
       "volume_ratio": 3.14,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.304528+00:00",
+      "updated": "2026-12-05T07:20:13.247121+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -725,7 +725,7 @@
       "volume_ratio": 1.59,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.456466+00:00",
+      "updated": "2026-12-05T07:20:13.447101+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -740,7 +740,7 @@
       "volume_ratio": 2.9,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.588451+00:00",
+      "updated": "2026-12-05T07:20:13.931442+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -755,7 +755,7 @@
       "volume_ratio": 1.55,
       "trend_up": false,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.718439+00:00",
+      "updated": "2026-12-05T07:20:14.152909+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -770,7 +770,7 @@
       "volume_ratio": 0.26,
       "trend_up": true,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:39.870654+00:00",
+      "updated": "2026-12-05T07:20:14.387898+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -785,7 +785,7 @@
       "volume_ratio": 0.24,
       "trend_up": true,
       "candle_time": "1796428800",
-      "updated": "2026-12-05T06:04:40.010326+00:00",
+      "updated": "2026-12-05T07:20:14.659984+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     }
@@ -833,19 +833,19 @@
   "daily_realized": 0.0,
   "consecutive_losses": 0,
   "strategy_performance": {
-    "momentum_breakout_ema50_rsi48_68_4h_v1": {
-      "closed": 7,
-      "wins": 4,
-      "losses": 3,
-      "win_rate": 57.1,
-      "net_profit": 2.19
-    },
     "bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock": {
       "closed": 0,
       "wins": 0,
       "losses": 0,
       "win_rate": null,
       "net_profit": 0
+    },
+    "momentum_breakout_ema50_rsi48_68_4h_v1": {
+      "closed": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_rate": 57.1,
+      "net_profit": 2.19
     }
   },
   "risk_controls": {
