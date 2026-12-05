@@ -607,7 +607,7 @@
   },
   "realized": -39.268686962932506,
   "invested": 0,
-  "updated": "2026-12-05T17:52:27.926187+00:00",
+  "updated": "2026-12-05T18:56:52.498882+00:00",
   "signals": {
     "BTC": {
       "price": 42222.8,
@@ -620,7 +620,7 @@
       "volume_ratio": 1.81,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:25.589855+00:00",
+      "updated": "2026-12-05T18:56:50.356826+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -635,7 +635,7 @@
       "volume_ratio": 2.41,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:25.782052+00:00",
+      "updated": "2026-12-05T18:56:50.531983+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -650,7 +650,7 @@
       "volume_ratio": 2.15,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:26.026006+00:00",
+      "updated": "2026-12-05T18:56:50.703770+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -665,7 +665,7 @@
       "volume_ratio": 3.53,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:26.202879+00:00",
+      "updated": "2026-12-05T18:56:50.876403+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -680,7 +680,7 @@
       "volume_ratio": 1.8,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:26.433136+00:00",
+      "updated": "2026-12-05T18:56:51.097489+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -695,7 +695,7 @@
       "volume_ratio": 2.69,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:26.636459+00:00",
+      "updated": "2026-12-05T18:56:51.306778+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -710,7 +710,7 @@
       "volume_ratio": 2.52,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:26.821610+00:00",
+      "updated": "2026-12-05T18:56:51.495825+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -725,7 +725,7 @@
       "volume_ratio": 1.63,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:27.019815+00:00",
+      "updated": "2026-12-05T18:56:51.715435+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -740,7 +740,7 @@
       "volume_ratio": 2.06,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:27.224236+00:00",
+      "updated": "2026-12-05T18:56:51.913362+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -755,7 +755,7 @@
       "volume_ratio": 1.69,
       "trend_up": false,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:27.442905+00:00",
+      "updated": "2026-12-05T18:56:52.107688+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -770,7 +770,7 @@
       "volume_ratio": 0.18,
       "trend_up": true,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:27.698806+00:00",
+      "updated": "2026-12-05T18:56:52.296239+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
@@ -785,7 +785,7 @@
       "volume_ratio": 0.31,
       "trend_up": true,
       "candle_time": "1796472000",
-      "updated": "2026-12-05T17:52:27.926030+00:00",
+      "updated": "2026-12-05T18:56:52.498762+00:00",
       "decision": "WAIT",
       "reason": "Keine neue abgeschlossene 4h-Kerze"
     }
