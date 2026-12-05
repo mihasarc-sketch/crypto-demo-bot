@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 44096.5,
-    "volume_usd_24h": 1004609227.49,
-    "spread_percent": 0.003
+    "price_usd": 44127.1,
+    "volume_usd_24h": 1079661011.93,
+    "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1383.57,
-    "volume_usd_24h": 258440795.9,
-    "spread_percent": 0.053
+    "price_usd": 1392.02,
+    "volume_usd_24h": 265148292.46,
+    "spread_percent": 0.052
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.71771,
-    "volume_usd_24h": 127725850.18,
-    "spread_percent": 0.017
+    "price_usd": 0.723,
+    "volume_usd_24h": 134497216.72,
+    "spread_percent": 0.014
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 841.08,
-    "volume_usd_24h": 86106418.15,
-    "spread_percent": 0.144
+    "price_usd": 841.33,
+    "volume_usd_24h": 102504825.13,
+    "spread_percent": 0.183
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 55.68,
-    "volume_usd_24h": 83896736.49,
-    "spread_percent": 0.036
-  },
-  {
-    "coin": "HYPE/USD",
-    "price_usd": 58.4,
-    "volume_usd_24h": 36387615.97,
-    "spread_percent": 0.034
-  },
-  {
-    "coin": "NEAR/USD",
-    "price_usd": 2.7475,
-    "volume_usd_24h": 31156200.2,
-    "spread_percent": 0.102
-  },
-  {
-    "coin": "SUI/USD",
-    "price_usd": 0.5434,
-    "volume_usd_24h": 16535637.62,
+    "price_usd": 56.16,
+    "volume_usd_24h": 88581791.13,
     "spread_percent": 0.018
   },
   {
-    "coin": "USDG/USD",
-    "price_usd": 0.9999,
-    "volume_usd_24h": 13028256.64,
-    "spread_percent": 0.01
+    "coin": "HYPE/USD",
+    "price_usd": 58.45,
+    "volume_usd_24h": 38623141.49,
+    "spread_percent": 0.068
+  },
+  {
+    "coin": "NEAR/USD",
+    "price_usd": 2.7445,
+    "volume_usd_24h": 32339135.14,
+    "spread_percent": 0.058
+  },
+  {
+    "coin": "SUI/USD",
+    "price_usd": 0.5495,
+    "volume_usd_24h": 17608512.16,
+    "spread_percent": 0.036
   },
   {
     "coin": "LINK/USD",
-    "price_usd": 7.37342,
-    "volume_usd_24h": 11503803.53,
-    "spread_percent": 0.127
+    "price_usd": 7.34386,
+    "volume_usd_24h": 13120818.33,
+    "spread_percent": 0.069
+  },
+  {
+    "coin": "TAO/USD",
+    "price_usd": 141.8972,
+    "volume_usd_24h": 12037062.88,
+    "spread_percent": 0.161
   }
 ]
