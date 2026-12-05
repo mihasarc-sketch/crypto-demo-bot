@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 44286.7,
-    "volume_usd_24h": 1085780497.83,
-    "spread_percent": 0.022
+    "price_usd": 44089.0,
+    "volume_usd_24h": 1131640417.39,
+    "spread_percent": 0.083
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1388.45,
-    "volume_usd_24h": 250142226.48,
-    "spread_percent": 0.015
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.74985,
-    "volume_usd_24h": 142985090.04,
-    "spread_percent": 0.015
-  },
-  {
-    "coin": "ZEC/USD",
-    "price_usd": 807.19,
-    "volume_usd_24h": 100845972.11,
-    "spread_percent": 0.061
-  },
-  {
-    "coin": "SOL/USD",
-    "price_usd": 56.74,
-    "volume_usd_24h": 93823318.53,
-    "spread_percent": 0.035
-  },
-  {
-    "coin": "HYPE/USD",
-    "price_usd": 58.18,
-    "volume_usd_24h": 41789091.92,
-    "spread_percent": 0.052
-  },
-  {
-    "coin": "NEAR/USD",
-    "price_usd": 2.7916,
-    "volume_usd_24h": 27209047.56,
-    "spread_percent": 0.057
-  },
-  {
-    "coin": "SUI/USD",
-    "price_usd": 0.5632,
-    "volume_usd_24h": 20236036.06,
+    "price_usd": 1395.2,
+    "volume_usd_24h": 257887741.63,
     "spread_percent": 0.036
   },
   {
-    "coin": "LINK/USD",
-    "price_usd": 7.47732,
-    "volume_usd_24h": 14771981.71,
-    "spread_percent": 0.024
+    "coin": "XRP/USD",
+    "price_usd": 0.74607,
+    "volume_usd_24h": 145547291.93,
+    "spread_percent": 0.016
   },
   {
-    "coin": "ADA/USD",
-    "price_usd": 0.121595,
-    "volume_usd_24h": 13924711.71,
-    "spread_percent": 0.081
+    "coin": "ZEC/USD",
+    "price_usd": 818.94,
+    "volume_usd_24h": 100604855.34,
+    "spread_percent": 0.147
+  },
+  {
+    "coin": "SOL/USD",
+    "price_usd": 56.54,
+    "volume_usd_24h": 97394520.39,
+    "spread_percent": 0.018
+  },
+  {
+    "coin": "HYPE/USD",
+    "price_usd": 56.98,
+    "volume_usd_24h": 43027059.85,
+    "spread_percent": 0.053
+  },
+  {
+    "coin": "NEAR/USD",
+    "price_usd": 2.7264,
+    "volume_usd_24h": 26962112.03,
+    "spread_percent": 0.066
+  },
+  {
+    "coin": "SUI/USD",
+    "price_usd": 0.5566,
+    "volume_usd_24h": 20598901.17,
+    "spread_percent": 0.054
+  },
+  {
+    "coin": "LINK/USD",
+    "price_usd": 7.42947,
+    "volume_usd_24h": 15697304.3,
+    "spread_percent": 0.089
+  },
+  {
+    "coin": "TAO/USD",
+    "price_usd": 145.3166,
+    "volume_usd_24h": 14609413.61,
+    "spread_percent": 0.099
   }
 ]
