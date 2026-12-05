@@ -607,7 +607,7 @@
   },
   "realized": -39.268686962932506,
   "invested": 0,
-  "updated": "2026-12-05T20:54:09.080871+00:00",
+  "updated": "2026-12-05T21:52:21.658119+00:00",
   "signals": {
     "BTC": {
       "price": 43154.4,
@@ -620,9 +620,9 @@
       "volume_ratio": 1.48,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:07.956391+00:00",
+      "updated": "2026-12-05T21:52:19.769829+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "ETH": {
       "price": 1310.9,
@@ -635,9 +635,9 @@
       "volume_ratio": 1.43,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.075138+00:00",
+      "updated": "2026-12-05T21:52:19.928684+00:00",
       "decision": "WAIT",
-      "reason": "Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "SOL": {
       "price": 56.15,
@@ -650,9 +650,9 @@
       "volume_ratio": 2.11,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.107247+00:00",
+      "updated": "2026-12-05T21:52:20.093341+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "XRP": {
       "price": 0.73181,
@@ -665,9 +665,9 @@
       "volume_ratio": 1.89,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.136288+00:00",
+      "updated": "2026-12-05T21:52:20.264758+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "ADA": {
       "price": 0.120126,
@@ -680,9 +680,9 @@
       "volume_ratio": 1.72,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.255047+00:00",
+      "updated": "2026-12-05T21:52:20.425806+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "DOGE": {
       "price": 0.0438207,
@@ -695,9 +695,9 @@
       "volume_ratio": 1.8,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.375205+00:00",
+      "updated": "2026-12-05T21:52:20.638484+00:00",
       "decision": "WAIT",
-      "reason": "Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "LINK": {
       "price": 7.21132,
@@ -710,9 +710,9 @@
       "volume_ratio": 2.25,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.509818+00:00",
+      "updated": "2026-12-05T21:52:20.809064+00:00",
       "decision": "WAIT",
-      "reason": "Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "AVAX": {
       "price": 5.284,
@@ -725,9 +725,9 @@
       "volume_ratio": 1.5,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.614527+00:00",
+      "updated": "2026-12-05T21:52:20.962293+00:00",
       "decision": "WAIT",
-      "reason": "Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "LTC": {
       "price": 32.21,
@@ -740,9 +740,9 @@
       "volume_ratio": 1.58,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.725105+00:00",
+      "updated": "2026-12-05T21:52:21.137636+00:00",
       "decision": "WAIT",
-      "reason": "Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "DOT": {
       "price": 0.4968,
@@ -755,9 +755,9 @@
       "volume_ratio": 1.03,
       "trend_up": false,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.835079+00:00",
+      "updated": "2026-12-05T21:52:21.309460+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; Ausbruchsvolumen unter 1.20x Durchschnitt; Trendfilter EMA50 nicht aufw\u00e4rts"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "GOLD": {
       "price": 3787.5,
@@ -770,9 +770,9 @@
       "volume_ratio": 0.18,
       "trend_up": true,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:08.958281+00:00",
+      "updated": "2026-12-05T21:52:21.478116+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     },
     "SILVER": {
       "price": 46.0676,
@@ -785,9 +785,9 @@
       "volume_ratio": 0.09,
       "trend_up": true,
       "candle_time": "1796486400",
-      "updated": "2026-12-05T20:54:09.080707+00:00",
+      "updated": "2026-12-05T21:52:21.657994+00:00",
       "decision": "WAIT",
-      "reason": "kein best\u00e4tigter R\u00fccklauf \u00fcber das untere Bollinger-Band; RSI \u00fcber 40 f\u00fcr Bollinger-Einstieg; Ausbruchsvolumen unter 1.20x Durchschnitt"
+      "reason": "Keine neue abgeschlossene 4h-Kerze"
     }
   },
   "last_candle": {
@@ -833,19 +833,19 @@
   "daily_realized": 0.0,
   "consecutive_losses": 0,
   "strategy_performance": {
-    "bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock": {
-      "closed": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": null,
-      "net_profit": 0
-    },
     "momentum_breakout_ema50_rsi48_68_4h_v1": {
       "closed": 7,
       "wins": 4,
       "losses": 3,
       "win_rate": 57.1,
       "net_profit": 2.19
+    },
+    "bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock": {
+      "closed": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "net_profit": 0
     }
   },
   "risk_controls": {
