@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 45608.6,
-    "volume_usd_24h": 539815074.58,
-    "spread_percent": 0.034
+    "price_usd": 46496.5,
+    "volume_usd_24h": 518988660.61,
+    "spread_percent": 0.03
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1423.86,
-    "volume_usd_24h": 134973538.59,
-    "spread_percent": 0.033
+    "price_usd": 1434.17,
+    "volume_usd_24h": 132880881.44,
+    "spread_percent": 0.026
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 60.51,
-    "volume_usd_24h": 73042265.62,
-    "spread_percent": 0.033
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.76366,
-    "volume_usd_24h": 40720119.65,
+    "price_usd": 61.24,
+    "volume_usd_24h": 73079985.53,
     "spread_percent": 0.016
   },
   {
+    "coin": "XRP/USD",
+    "price_usd": 0.76925,
+    "volume_usd_24h": 40468005.3,
+    "spread_percent": 0.001
+  },
+  {
     "coin": "ZEC/USD",
-    "price_usd": 810.5,
-    "volume_usd_24h": 32444898.45,
-    "spread_percent": 0.115
+    "price_usd": 824.28,
+    "volume_usd_24h": 31971580.26,
+    "spread_percent": 0.095
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 62.05,
-    "volume_usd_24h": 15370848.72,
-    "spread_percent": 0.048
+    "price_usd": 62.73,
+    "volume_usd_24h": 14581280.34,
+    "spread_percent": 0.032
   },
   {
     "coin": "ALGO/USD",
-    "price_usd": 0.1272,
-    "volume_usd_24h": 13360610.29,
-    "spread_percent": 0.244
+    "price_usd": 0.12322,
+    "volume_usd_24h": 12105514.3,
+    "spread_percent": 0.106
   },
   {
     "coin": "STRK/USD",
-    "price_usd": 0.05987,
-    "volume_usd_24h": 12729182.04,
-    "spread_percent": 0.301
+    "price_usd": 0.05834,
+    "volume_usd_24h": 12026656.24,
+    "spread_percent": 0.291
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.8893,
-    "volume_usd_24h": 10814442.8,
-    "spread_percent": 0.111
+    "price_usd": 2.8887,
+    "volume_usd_24h": 10906134.09,
+    "spread_percent": 0.055
   },
   {
     "coin": "LINK/USD",
-    "price_usd": 7.47199,
-    "volume_usd_24h": 10225147.78,
-    "spread_percent": 0.07
+    "price_usd": 7.55256,
+    "volume_usd_24h": 10281246.59,
+    "spread_percent": 0.033
   }
 ]
