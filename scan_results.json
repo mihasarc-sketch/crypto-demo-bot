@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 46043.4,
-    "volume_usd_24h": 590771658.07,
+    "price_usd": 46586.9,
+    "volume_usd_24h": 559573640.08,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1441.97,
-    "volume_usd_24h": 142957375.68,
+    "price_usd": 1448.17,
+    "volume_usd_24h": 138896595.1,
     "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 61.56,
-    "volume_usd_24h": 72469552.0,
+    "price_usd": 61.88,
+    "volume_usd_24h": 74315189.02,
     "spread_percent": 0.016
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.76861,
-    "volume_usd_24h": 45405647.87,
-    "spread_percent": 0.012
-  },
-  {
-    "coin": "ZEC/USD",
-    "price_usd": 843.68,
-    "volume_usd_24h": 34548080.65,
-    "spread_percent": 0.047
-  },
-  {
-    "coin": "HYPE/USD",
-    "price_usd": 62.23,
-    "volume_usd_24h": 16117297.9,
-    "spread_percent": 0.016
-  },
-  {
-    "coin": "ALGO/USD",
-    "price_usd": 0.13266,
-    "volume_usd_24h": 15968190.2,
-    "spread_percent": 0.166
-  },
-  {
-    "coin": "STRK/USD",
-    "price_usd": 0.06458,
-    "volume_usd_24h": 15046307.06,
-    "spread_percent": 0.48
-  },
-  {
-    "coin": "NEAR/USD",
-    "price_usd": 2.971,
-    "volume_usd_24h": 12596174.51,
+    "price_usd": 0.77301,
+    "volume_usd_24h": 44896397.49,
     "spread_percent": 0.01
   },
   {
+    "coin": "ZEC/USD",
+    "price_usd": 841.77,
+    "volume_usd_24h": 35444126.3,
+    "spread_percent": 0.056
+  },
+  {
+    "coin": "ALGO/USD",
+    "price_usd": 0.13092,
+    "volume_usd_24h": 15608728.18,
+    "spread_percent": 0.145
+  },
+  {
+    "coin": "HYPE/USD",
+    "price_usd": 62.57,
+    "volume_usd_24h": 15376728.53,
+    "spread_percent": 0.032
+  },
+  {
+    "coin": "STRK/USD",
+    "price_usd": 0.06486,
+    "volume_usd_24h": 14858549.72,
+    "spread_percent": 0.139
+  },
+  {
+    "coin": "NEAR/USD",
+    "price_usd": 2.9788,
+    "volume_usd_24h": 12360781.51,
+    "spread_percent": 0.05
+  },
+  {
     "coin": "LINK/USD",
-    "price_usd": 7.53883,
-    "volume_usd_24h": 11408948.55,
-    "spread_percent": 0.045
+    "price_usd": 7.56378,
+    "volume_usd_24h": 10557543.26,
+    "spread_percent": 0.084
   }
 ]
