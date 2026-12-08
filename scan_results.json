@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 47541.3,
-    "volume_usd_24h": 540749274.6,
+    "price_usd": 47428.2,
+    "volume_usd_24h": 495778011.59,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1449.25,
-    "volume_usd_24h": 85596188.75,
+    "price_usd": 1436.39,
+    "volume_usd_24h": 79958395.26,
     "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 59.85,
-    "volume_usd_24h": 46061031.76,
+    "price_usd": 59.28,
+    "volume_usd_24h": 40620612.44,
     "spread_percent": 0.017
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.79527,
-    "volume_usd_24h": 42664428.55,
-    "spread_percent": 0.015
+    "price_usd": 0.788,
+    "volume_usd_24h": 39425437.4,
+    "spread_percent": 0.008
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 774.7,
-    "volume_usd_24h": 28214534.02,
-    "spread_percent": 0.068
+    "price_usd": 754.54,
+    "volume_usd_24h": 27264793.42,
+    "spread_percent": 0.046
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 59.44,
-    "volume_usd_24h": 11815791.34,
-    "spread_percent": 0.017
+    "price_usd": 58.65,
+    "volume_usd_24h": 11653115.06,
+    "spread_percent": 0.034
   },
   {
     "coin": "USDG/USD",
     "price_usd": 1.0,
-    "volume_usd_24h": 10897741.25,
+    "volume_usd_24h": 10737110.11,
     "spread_percent": 0.01
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.9684,
-    "volume_usd_24h": 8907374.28,
-    "spread_percent": 0.057
+    "price_usd": 2.9229,
+    "volume_usd_24h": 9330994.64,
+    "spread_percent": 0.031
   },
   {
     "coin": "STRK/USD",
-    "price_usd": 0.06115,
-    "volume_usd_24h": 8569494.51,
-    "spread_percent": 0.556
+    "price_usd": 0.0535,
+    "volume_usd_24h": 6844307.02,
+    "spread_percent": 0.28
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 35.88,
-    "volume_usd_24h": 6444254.42,
-    "spread_percent": 0.056
+    "coin": "XDG/USD",
+    "price_usd": 0.0486648,
+    "volume_usd_24h": 5559643.01,
+    "spread_percent": 0.021
   }
 ]
