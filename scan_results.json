@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 47350.1,
-    "volume_usd_24h": 313999979.77,
+    "price_usd": 47393.0,
+    "volume_usd_24h": 310429045.05,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1423.87,
-    "volume_usd_24h": 70990481.28,
+    "price_usd": 1418.59,
+    "volume_usd_24h": 72229165.44,
     "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 59.53,
-    "volume_usd_24h": 35020348.75,
+    "price_usd": 59.44,
+    "volume_usd_24h": 34157128.92,
     "spread_percent": 0.017
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.78854,
-    "volume_usd_24h": 20695514.44,
-    "spread_percent": 0.005
+    "price_usd": 0.78646,
+    "volume_usd_24h": 20966576.12,
+    "spread_percent": 0.01
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 756.84,
-    "volume_usd_24h": 16661686.08,
-    "spread_percent": 0.034
+    "price_usd": 749.54,
+    "volume_usd_24h": 17618100.74,
+    "spread_percent": 0.076
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.9,
-    "volume_usd_24h": 7755500.24,
-    "spread_percent": 0.003
-  },
-  {
-    "coin": "HYPE/USD",
-    "price_usd": 59.04,
-    "volume_usd_24h": 6787843.09,
-    "spread_percent": 0.017
-  },
-  {
-    "coin": "ALGO/USD",
-    "price_usd": 0.09515,
-    "volume_usd_24h": 5396466.94,
+    "price_usd": 2.827,
+    "volume_usd_24h": 8558974.26,
     "spread_percent": 0.074
   },
   {
-    "coin": "STRK/USD",
-    "price_usd": 0.04596,
-    "volume_usd_24h": 5376972.32,
-    "spread_percent": 0.131
+    "coin": "HYPE/USD",
+    "price_usd": 59.09,
+    "volume_usd_24h": 6367425.64,
+    "spread_percent": 0.034
+  },
+  {
+    "coin": "ALGO/USD",
+    "price_usd": 0.09334,
+    "volume_usd_24h": 5262453.71,
+    "spread_percent": 0.075
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 344.2,
-    "volume_usd_24h": 4747185.57,
-    "spread_percent": 0.102
+    "price_usd": 344.8,
+    "volume_usd_24h": 4839071.75,
+    "spread_percent": 0.113
+  },
+  {
+    "coin": "ENA/USD",
+    "price_usd": 0.106,
+    "volume_usd_24h": 4682967.51,
+    "spread_percent": 0.189
   }
 ]
