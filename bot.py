@@ -291,7 +291,7 @@ def main():
     state.setdefault("consecutive_losses", 0)
     messages, market_lines, decision_lines, errors = [], [], [], []
     signals, prices = {}, {}
-    print("CRYPTO DEMO BOT 5.6 - BALANCED / TRAILING PRIORITY / COMBINED DAILY RISK / 4H")
+    print("CRYPTO DEMO BOT 5.7 - BALANCED / TRAILING PRIORITY / COMBINED DAILY RISK / 4H")
     print("PAPER TRADING - KEIN ECHTHANDEL - KEINE ECHTEN ORDERS")
 
     for coin in COINS:
@@ -502,7 +502,7 @@ def main():
         }
 
     report = [
-        "🤖 CRYPTO DEMO BOT 5.6 - AUSGEWOGEN",
+        "🤖 CRYPTO DEMO BOT 5.7 - AUSGEWOGEN",
         "Strategie A: Bollinger-Reclaim + EMA50-Aufwärtstrend + RSI <= 40 | 4H",
         f"Strategie B: Momentum-Ausbruch über {MOMENTUM_BREAKOUT_LOOKBACK}-Kerzen-Hoch + EMA50 steigend + RSI {MOMENTUM_RSI_MIN:.0f}-{MOMENTUM_RSI_MAX:.0f} + max. {MOMENTUM_MAX_EMA_DISTANCE:.1%} über EMA50 + Volumen >= {BREAKOUT_VOLUME_MULTIPLE:.2f}x Durchschnitt | 4H",
         f"Strategie C: Früherholung über steigende EMA20 + Rückeroberung + positive Kerze + RSI {RECOVERY_RSI_MIN:.0f}-{RECOVERY_RSI_MAX:.0f} + Volumen >= {RECOVERY_VOLUME_MULTIPLE:.2f}x Durchschnitt + max. {RECOVERY_MAX_EMA20_DISTANCE:.1%} über EMA20 | 4H",
