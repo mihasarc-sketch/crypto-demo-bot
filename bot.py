@@ -36,6 +36,10 @@ MOMENTUM_RSI_MIN = 48.0
 MOMENTUM_RSI_MAX = 68.0
 MOMENTUM_MAX_EMA_DISTANCE = 0.025
 MOMENTUM_BREAKOUT_LOOKBACK = 10
+RECOVERY_RSI_MIN = 42.0
+RECOVERY_RSI_MAX = 60.0
+RECOVERY_VOLUME_MULTIPLE = 0.80
+RECOVERY_MAX_EMA20_DISTANCE = 0.015
 BB_PERIOD = 20
 BB_DEVIATIONS = 2.0
 RSI_PERIOD = 14
@@ -158,12 +162,15 @@ def market(coin):
         previous_lower = bands(closes[:-1])[1]
         ema50 = ema(closes, 50)
         ema50_previous = ema(closes[:-1], 50)
+        ema20 = ema(closes, 20)
+        ema20_previous = ema(closes[:-1], 20)
         last = rows[-1]
         return {
             "price": last["close"], "open": last["open"], "high": last["high"], "low": last["low"],
             "middle": middle, "lower": lower, "previous_close": closes[-2],
             "previous_lower": previous_lower, "rsi": rsi(closes),
             "ema50": ema50, "ema50_previous": ema50_previous,
+            "ema20": ema20, "ema20_previous": ema20_previous,
             "prior_high": max(row["high"] for row in rows[-11:-1]),
             "volume": last.get("volume", 0.0),
             "average_volume": (sum(row.get("volume", 0.0) for row in rows[-VOLUME_LOOKBACK-1:-1]) / VOLUME_LOOKBACK
@@ -189,12 +196,15 @@ def market(coin):
             previous_lower = bands(closes[:-1])[1]
             ema50 = ema(closes, 50)
             ema50_previous = ema(closes[:-1], 50)
+            ema20 = ema(closes, 20)
+            ema20_previous = ema(closes[:-1], 20)
             last = rows[-1]
             return {
                 "price": float(last[4]), "open": float(last[1]), "high": float(last[2]), "low": float(last[3]),
                 "middle": middle, "lower": lower, "previous_close": closes[-2],
                 "previous_lower": previous_lower, "rsi": rsi(closes),
                 "ema50": ema50, "ema50_previous": ema50_previous,
+                "ema20": ema20, "ema20_previous": ema20_previous,
                 "prior_high": max(float(row[2]) for row in rows[-11:-1]),
                 "volume": float(last[6]),
                 "average_volume": (sum(float(row[6]) for row in rows[-VOLUME_LOOKBACK-1:-1]) / VOLUME_LOOKBACK
@@ -380,6 +390,23 @@ def main():
                         and price <= data["ema50"] * (1 + MOMENTUM_MAX_EMA_DISTANCE)
                         and volume_ok
                     )
+                    recovery_volume_ok = (
+                        float(data.get("average_volume", 0.0)) > 0
+                        and float(data.get("volume", 0.0)) >=
+                            float(data["average_volume"]) * RECOVERY_VOLUME_MULTIPLE
+                    )
+                    # Earlier recovery entry: short EMA20 turns upward and price closes
+                    # back above it after being near/below it on the prior candle.
+                    # This deliberately does not require the slower EMA50 trend to turn.
+                    recovery_signal = (
+                        price > data["ema20"]
+                        and data["ema20"] > data["ema20_previous"]
+                        and data["previous_close"] <= data["ema20_previous"] * 1.01
+                        and price > data["open"]
+                        and RECOVERY_RSI_MIN <= data["rsi"] <= RECOVERY_RSI_MAX
+                        and recovery_volume_ok
+                        and price <= data["ema20"] * (1 + RECOVERY_MAX_EMA20_DISTANCE)
+                    )
                     combined_daily_pnl = daily_risk_pnl(state, prices)
                     risk_pause = (
                         combined_daily_pnl <= -DAILY_MAX_LOSS
@@ -394,14 +421,18 @@ def main():
                     elif len(state["positions"]) >= MAX_OPEN_POSITIONS:
                         decision_lines.append(f"{coin}: WARTEN - maximal {MAX_OPEN_POSITIONS} Positionen gleichzeitig")
                         signal.update({"decision": "WAIT", "reason": "Maximale Anzahl offener Positionen erreicht"})
-                    elif entry_signal or momentum_signal:
+                    elif entry_signal or momentum_signal or recovery_signal:
                         strategy = ("bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock" if entry_signal
-                                    else "momentum_breakout_ema50_rsi48_68_4h_v1")
+                                    else "momentum_breakout_ema50_rsi48_68_4h_v1" if momentum_signal
+                                    else "early_recovery_ema20_rsi42_60_volume080_4h_v1")
                         result = buy(state, coin, price, strategy)
                         if result:
                             messages.append(result)
-                            decision_lines.append(f"{coin}: KAUFSIGNAL - DEMO-KAUF ({'Bollinger-Reclaim' if entry_signal else 'Momentum-Ausbruch'})")
-                            signal.update({"decision": "BUY", "reason": ("Bollinger-Reclaim + RSI <= 40" if entry_signal else f"Momentum-Ausbruch + Volumen {float(data['volume']) / float(data['average_volume']):.2f}x Durchschnitt; EMA50 steigend; RSI 48-68")})
+                            decision_lines.append(f"{coin}: KAUFSIGNAL - DEMO-KAUF ({'Bollinger-Reclaim' if entry_signal else 'Momentum-Ausbruch' if momentum_signal else 'Früherholung EMA20'})")
+                            buy_reason = ("Bollinger-Reclaim + RSI <= 40" if entry_signal else
+                                          f"Momentum-Ausbruch + Volumen {float(data['volume']) / float(data['average_volume']):.2f}x Durchschnitt; EMA50 steigend; RSI 48-68" if momentum_signal else
+                                          f"Früherholung: EMA20 steigend, Rückeroberung, RSI {data['rsi']:.1f}, Volumen {float(data['volume']) / float(data['average_volume']):.2f}x")
+                            signal.update({"decision": "BUY", "reason": buy_reason})
                         else:
                             decision_lines.append(f"{coin}: KEIN KAUF - virtuelles Budget zu klein")
                             signal.update({"decision": "WAIT", "reason": "Virtuelles Budget zu klein"})
@@ -415,6 +446,16 @@ def main():
                             reasons.append(f"Ausbruchsvolumen unter {BREAKOUT_VOLUME_MULTIPLE:.2f}x Durchschnitt")
                         if not (price > data["ema50"] and data["ema50"] > data["ema50_previous"]):
                             reasons.append("Trendfilter EMA50 nicht aufwärts")
+                        if not (price > data["ema20"] and data["ema20"] > data["ema20_previous"]):
+                            reasons.append("Früherholung: Kurs nicht über steigender EMA20")
+                        if not (data["previous_close"] <= data["ema20_previous"] * 1.01 and price > data["open"]):
+                            reasons.append("Früherholung: Rückeroberung mit positiver Kerze fehlt")
+                        if not (RECOVERY_RSI_MIN <= data["rsi"] <= RECOVERY_RSI_MAX):
+                            reasons.append(f"Früherholung: RSI nicht zwischen {RECOVERY_RSI_MIN:.0f} und {RECOVERY_RSI_MAX:.0f}")
+                        if not recovery_volume_ok:
+                            reasons.append(f"Früherholung: Volumen unter {RECOVERY_VOLUME_MULTIPLE:.2f}x Durchschnitt")
+                        if price > data["ema20"] * (1 + RECOVERY_MAX_EMA20_DISTANCE):
+                            reasons.append("Früherholung: Kurs zu weit über EMA20")
                         reason = "; ".join(reasons) or "Einstiegsbedingungen nicht vollständig"
                         decision_lines.append(f"{coin}: KEIN KAUF - {reason}")
                         signal.update({"decision": "WAIT", "reason": reason})
@@ -445,7 +486,8 @@ def main():
     profit_factor = gross_profit / gross_loss if gross_loss else None
     tracked_strategies = {
         "bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock",
-        "momentum_breakout_ema50_rsi48_68_4h_v1"
+        "momentum_breakout_ema50_rsi48_68_4h_v1",
+        "early_recovery_ema20_rsi42_60_volume080_4h_v1"
     }
     strategy_performance = {}
     for strategy in tracked_strategies:
@@ -463,6 +505,7 @@ def main():
         "🤖 CRYPTO DEMO BOT 5.6 - AUSGEWOGEN",
         "Strategie A: Bollinger-Reclaim + EMA50-Aufwärtstrend + RSI <= 40 | 4H",
         f"Strategie B: Momentum-Ausbruch über {MOMENTUM_BREAKOUT_LOOKBACK}-Kerzen-Hoch + EMA50 steigend + RSI {MOMENTUM_RSI_MIN:.0f}-{MOMENTUM_RSI_MAX:.0f} + max. {MOMENTUM_MAX_EMA_DISTANCE:.1%} über EMA50 + Volumen >= {BREAKOUT_VOLUME_MULTIPLE:.2f}x Durchschnitt | 4H",
+        f"Strategie C: Früherholung über steigende EMA20 + Rückeroberung + positive Kerze + RSI {RECOVERY_RSI_MIN:.0f}-{RECOVERY_RSI_MAX:.0f} + Volumen >= {RECOVERY_VOLUME_MULTIPLE:.2f}x Durchschnitt + max. {RECOVERY_MAX_EMA20_DISTANCE:.1%} über EMA20 | 4H",
         f"Risikokontrolle: Tagesverlust-Limit {DAILY_MAX_LOSS:.2f} USD (realisierte + offene Verluste) | Kaufpause nach {MAX_CONSECUTIVE_LOSSES} Verlusten in Folge | max. {MAX_OPEN_POSITIONS} Positionen",
         "Neue Trades: Stop-Loss 4 % | Take-Profit 6 % | Gewinnsicherung ab +3 %, mindestens +1 % brutto, Trailing 2,5 % | max. 4 Positionen",
         "Bestehende Positionen behalten ihre gespeicherten Stop-/Zielwerte.",
@@ -486,6 +529,7 @@ def main():
         f"Tagesergebnis realisiert: {float(state.get('daily_realized', 0.0)):+.2f} USD | offene Positionen: {open_positions_unrealized(state, prices):+.2f} USD | zusammen: {combined_daily_pnl:+.2f} USD | Verlustserie: {int(state.get('consecutive_losses', 0))}",
         "Strategie A (nur korrekt zugeordnete Abschlüsse): " + json.dumps(strategy_performance["bollinger_reclaim_ema50_rsi40_4h_v3_profit_lock"]),
         "Strategie B (nur korrekt zugeordnete Abschlüsse): " + json.dumps(strategy_performance["momentum_breakout_ema50_rsi48_68_4h_v1"]),
+        "Strategie C (nur korrekt zugeordnete Abschlüsse): " + json.dumps(strategy_performance["early_recovery_ema20_rsi42_60_volume080_4h_v1"]),
         "━━━━━━━━━━━━━━━━", "PAPER TRADING - KEINE ECHTEN BÖRSENORDERS"
     ]
     if messages:
@@ -508,7 +552,7 @@ def main():
                        or int(state.get("consecutive_losses", 0)) >= MAX_CONSECUTIVE_LOSSES)
     }
     state["updated"] = datetime.now(timezone.utc).isoformat()
-    state["strategy_version"] = "5.6_balanced_trailing_priority_combined_daily_loss_paper"
+    state["strategy_version"] = "5.7_balanced_early_recovery_ema20_paper"
     save_state(state)
     telegram(report_text)
 
