@@ -7,8 +7,8 @@ import urllib.error
 from pathlib import Path
 from datetime import datetime, timezone
 
-# CRYPTO DEMO BOT 5.4 - PAPER TRADING ONLY - NO REAL ORDERS
-# Strategy 5.3 plus a filtered momentum-breakout entry; virtual-only.
+# CRYPTO DEMO BOT 5.8 - PAPER TRADING ONLY - NO REAL ORDERS
+# Strategy-specific exits for Bollinger, momentum and early-recovery entries; virtual-only.
 COINS = {
     "BTC": ["XBTUSD"], "ETH": ["ETHUSD"], "SOL": ["SOLUSD"], "XRP": ["XRPUSD"],
     "ADA": ["ADAUSD"], "DOGE": ["DOGEUSD", "XDGUSD"], "LINK": ["LINKUSD"],
@@ -228,6 +228,7 @@ def buy(state, coin, price, strategy="bollinger_reclaim_ema50_rsi40_4h_v3_profit
         "strategy": strategy,
         "stop_loss_pct": NEW_STOP_LOSS, "take_profit_pct": NEW_TAKE_PROFIT,
         "peak_price": execution_price, "profit_lock_active": False,
+        "below_ema20_count": 0,
         "opened_at": datetime.now(timezone.utc).isoformat()
     }
     state["trades"].append({
@@ -291,7 +292,7 @@ def main():
     state.setdefault("consecutive_losses", 0)
     messages, market_lines, decision_lines, errors = [], [], [], []
     signals, prices = {}, {}
-    print("CRYPTO DEMO BOT 5.7 - BALANCED / TRAILING PRIORITY / COMBINED DAILY RISK / 4H")
+    print("CRYPTO DEMO BOT 5.8 - STRATEGY-SPECIFIC EXITS / TRAILING PRIORITY / COMBINED DAILY RISK / 4H")
     print("PAPER TRADING - KEIN ECHTHANDEL - KEINE ECHTEN ORDERS")
 
     for coin in COINS:
@@ -358,11 +359,39 @@ def main():
                         messages.append(sell(state, coin, exit_price, f"Take-Profit {target_pct:.0%}"))
                         decision_lines.append(f"{coin}: VERKAUF - Take-Profit {target_pct:.0%}")
                         signal.update({"decision": "SELL", "reason": f"Take-Profit {target_pct:.0%}"})
-                    elif price >= data["middle"]:
-                        messages.append(sell(state, coin, price, "Bollinger-Mittelband erreicht"))
-                        decision_lines.append(f"{coin}: VERKAUF - Bollinger-Mittelband erreicht")
-                        signal.update({"decision": "SELL", "reason": "Bollinger-Mittelband erreicht"})
                     else:
+                        strategy_key = position.get("strategy", "legacy_unclassified")
+                        below_ema20 = price < data["ema20"]
+                        if strategy_key == "momentum_breakout_ema50_rsi48_68_4h_v1":
+                            position["below_ema20_count"] = (
+                                int(position.get("below_ema20_count", 0)) + 1 if below_ema20 else 0
+                            )
+                            if position["below_ema20_count"] >= 2:
+                                reason = "Momentum-Ausstieg: 2 abgeschlossene 4h-Schlüsse unter EMA20"
+                                messages.append(sell(state, coin, price, reason))
+                                decision_lines.append(f"{coin}: VERKAUF - Momentum-Trend unter EMA20 verloren")
+                                signal.update({"decision": "SELL", "reason": reason})
+                                signals[coin] = signal
+                                continue
+                        elif strategy_key == "early_recovery_ema20_rsi42_60_volume080_4h_v1":
+                            recovery_trend_broken = below_ema20 and data["ema20"] < data["ema20_previous"]
+                            position["below_ema20_count"] = (
+                                int(position.get("below_ema20_count", 0)) + 1 if recovery_trend_broken else 0
+                            )
+                            if position["below_ema20_count"] >= 2:
+                                reason = "Früherholungs-Ausstieg: 2 4h-Schlüsse unter fallender EMA20"
+                                messages.append(sell(state, coin, price, reason))
+                                decision_lines.append(f"{coin}: VERKAUF - Früherholungstrend gebrochen")
+                                signal.update({"decision": "SELL", "reason": reason})
+                                signals[coin] = signal
+                                continue
+                        elif price >= data["middle"]:
+                            messages.append(sell(state, coin, price, "Bollinger-Mittelband erreicht"))
+                            decision_lines.append(f"{coin}: VERKAUF - Bollinger-Mittelband erreicht")
+                            signal.update({"decision": "SELL", "reason": "Bollinger-Mittelband erreicht"})
+                            signals[coin] = signal
+                            continue
+
                         position["peak_price"] = max(previous_peak, float(data["high"]))
                         if lock_was_active or price >= entry_price * (1 + PROFIT_LOCK_ACTIVATION):
                             position["profit_lock_active"] = True
@@ -502,12 +531,13 @@ def main():
         }
 
     report = [
-        "🤖 CRYPTO DEMO BOT 5.7 - AUSGEWOGEN",
+        "🤖 CRYPTO DEMO BOT 5.8 - AUSGEWOGEN",
         "Strategie A: Bollinger-Reclaim + EMA50-Aufwärtstrend + RSI <= 40 | 4H",
         f"Strategie B: Momentum-Ausbruch über {MOMENTUM_BREAKOUT_LOOKBACK}-Kerzen-Hoch + EMA50 steigend + RSI {MOMENTUM_RSI_MIN:.0f}-{MOMENTUM_RSI_MAX:.0f} + max. {MOMENTUM_MAX_EMA_DISTANCE:.1%} über EMA50 + Volumen >= {BREAKOUT_VOLUME_MULTIPLE:.2f}x Durchschnitt | 4H",
         f"Strategie C: Früherholung über steigende EMA20 + Rückeroberung + positive Kerze + RSI {RECOVERY_RSI_MIN:.0f}-{RECOVERY_RSI_MAX:.0f} + Volumen >= {RECOVERY_VOLUME_MULTIPLE:.2f}x Durchschnitt + max. {RECOVERY_MAX_EMA20_DISTANCE:.1%} über EMA20 | 4H",
         f"Risikokontrolle: Tagesverlust-Limit {DAILY_MAX_LOSS:.2f} USD (realisierte + offene Verluste) | Kaufpause nach {MAX_CONSECUTIVE_LOSSES} Verlusten in Folge | max. {MAX_OPEN_POSITIONS} Positionen",
         "Neue Trades: Stop-Loss 4 % | Take-Profit 6 % | Gewinnsicherung ab +3 %, mindestens +1 % brutto, Trailing 2,5 % | max. 4 Positionen",
+        "Ausstiege: Strategie A/Altbestand = Bollinger-Mittellinie; Strategie B = 2 abgeschlossene 4h-Schlüsse unter EMA20; Strategie C = 2 abgeschlossene 4h-Schlüsse unter fallender EMA20.",
         "Bestehende Positionen behalten ihre gespeicherten Stop-/Zielwerte.",
         "PAPER TRADING - KEIN ECHTHANDEL",
         "Gebühr 0,10 % + Slippage 0,05 % je Seite (simuliert)",
@@ -552,7 +582,7 @@ def main():
                        or int(state.get("consecutive_losses", 0)) >= MAX_CONSECUTIVE_LOSSES)
     }
     state["updated"] = datetime.now(timezone.utc).isoformat()
-    state["strategy_version"] = "5.7_balanced_early_recovery_ema20_paper"
+    state["strategy_version"] = "5.8_balanced_strategy_specific_exits_paper"
     save_state(state)
     telegram(report_text)
 
