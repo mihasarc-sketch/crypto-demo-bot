@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 46536.3,
-    "volume_usd_24h": 113391065.57,
+    "price_usd": 46460.5,
+    "volume_usd_24h": 138558278.46,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1550.53,
-    "volume_usd_24h": 41493117.03,
+    "price_usd": 1537.25,
+    "volume_usd_24h": 59627426.24,
     "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 59.68,
-    "volume_usd_24h": 13576502.1,
+    "price_usd": 60.42,
+    "volume_usd_24h": 16034452.22,
     "spread_percent": 0.017
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.78359,
-    "volume_usd_24h": 11035982.51,
+    "price_usd": 0.78476,
+    "volume_usd_24h": 12617431.88,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 668.8,
-    "volume_usd_24h": 10092469.0,
-    "spread_percent": 0.037
+    "price_usd": 683.66,
+    "volume_usd_24h": 11395385.73,
+    "spread_percent": 0.048
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 66.02,
-    "volume_usd_24h": 6300343.01,
-    "spread_percent": 0.015
+    "price_usd": 66.25,
+    "volume_usd_24h": 6166322.48,
+    "spread_percent": 0.03
   },
   {
-    "coin": "TAO/USD",
-    "price_usd": 175.1042,
-    "volume_usd_24h": 6020979.08,
-    "spread_percent": 0.056
-  },
-  {
-    "coin": "LTC/USD",
-    "price_usd": 42.7,
-    "volume_usd_24h": 5177452.75,
-    "spread_percent": 0.023
+    "coin": "VVV/USD",
+    "price_usd": 31.927,
+    "volume_usd_24h": 5026618.75,
+    "spread_percent": 0.041
   },
   {
     "coin": "ENA/USD",
     "price_usd": 0.127,
-    "volume_usd_24h": 4500757.21,
+    "volume_usd_24h": 4672733.27,
     "spread_percent": 0.157
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 373.01,
-    "volume_usd_24h": 4451044.15,
-    "spread_percent": 0.121
+    "price_usd": 376.25,
+    "volume_usd_24h": 4619248.83,
+    "spread_percent": 0.072
+  },
+  {
+    "coin": "TAO/USD",
+    "price_usd": 173.1869,
+    "volume_usd_24h": 4520021.38,
+    "spread_percent": 0.031
   }
 ]
