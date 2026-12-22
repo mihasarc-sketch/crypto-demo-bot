@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 45817.2,
-    "volume_usd_24h": 221302584.2,
+    "price_usd": 45463.8,
+    "volume_usd_24h": 236169684.66,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1506.96,
-    "volume_usd_24h": 63356898.58,
-    "spread_percent": 0.014
+    "price_usd": 1472.55,
+    "volume_usd_24h": 76117974.44,
+    "spread_percent": 0.001
+  },
+  {
+    "coin": "XRP/USD",
+    "price_usd": 0.74603,
+    "volume_usd_24h": 22472266.28,
+    "spread_percent": 0.001
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 58.07,
-    "volume_usd_24h": 20571861.51,
+    "price_usd": 57.6,
+    "volume_usd_24h": 20622824.93,
     "spread_percent": 0.017
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 619.01,
-    "volume_usd_24h": 18281406.78,
-    "spread_percent": 0.09
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.75548,
-    "volume_usd_24h": 18270460.63,
-    "spread_percent": 0.011
+    "price_usd": 613.79,
+    "volume_usd_24h": 20158669.73,
+    "spread_percent": 0.033
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 65.31,
-    "volume_usd_24h": 9548004.96,
+    "price_usd": 65.93,
+    "volume_usd_24h": 11526124.25,
     "spread_percent": 0.015
+  },
+  {
+    "coin": "ALGO/USD",
+    "price_usd": 0.10176,
+    "volume_usd_24h": 6712538.41,
+    "spread_percent": 0.049
+  },
+  {
+    "coin": "USDG/USD",
+    "price_usd": 0.9999,
+    "volume_usd_24h": 6444622.4,
+    "spread_percent": 0.01
   },
   {
     "coin": "SOFID/USD",
     "price_usd": 0.99982,
-    "volume_usd_24h": 6559405.53,
+    "volume_usd_24h": 5662753.1,
     "spread_percent": 0.006
   },
   {
-    "coin": "USDG/USD",
-    "price_usd": 1.0,
-    "volume_usd_24h": 6497123.41,
-    "spread_percent": 0.01
-  },
-  {
-    "coin": "ALGO/USD",
-    "price_usd": 0.09725,
-    "volume_usd_24h": 5342985.97,
-    "spread_percent": 0.123
-  },
-  {
-    "coin": "XMR/USD",
-    "price_usd": 377.31,
-    "volume_usd_24h": 4982339.23,
-    "spread_percent": 0.093
+    "coin": "ONDO/USD",
+    "price_usd": 0.1565,
+    "volume_usd_24h": 5629070.73,
+    "spread_percent": 0.109
   }
 ]
