@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 49220.9,
-    "volume_usd_24h": 319617267.64,
+    "price_usd": 50341.3,
+    "volume_usd_24h": 413317598.82,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1559.19,
-    "volume_usd_24h": 99283550.01,
-    "spread_percent": 0.015
+    "price_usd": 1597.49,
+    "volume_usd_24h": 103050969.17,
+    "spread_percent": 0.001
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.80886,
-    "volume_usd_24h": 83776049.07,
+    "price_usd": 0.82371,
+    "volume_usd_24h": 87956038.5,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 804.8,
-    "volume_usd_24h": 64772111.05,
-    "spread_percent": 0.017
+    "price_usd": 816.41,
+    "volume_usd_24h": 68293251.48,
+    "spread_percent": 0.031
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 61.22,
-    "volume_usd_24h": 30122729.7,
+    "price_usd": 62.08,
+    "volume_usd_24h": 33154329.25,
     "spread_percent": 0.016
   },
   {
     "coin": "XDG/USD",
-    "price_usd": 0.0499211,
-    "volume_usd_24h": 15057708.9,
-    "spread_percent": 0.016
+    "price_usd": 0.0508458,
+    "volume_usd_24h": 14965638.48,
+    "spread_percent": 0.037
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 70.3,
-    "volume_usd_24h": 11851907.95,
-    "spread_percent": 0.043
+    "price_usd": 69.9,
+    "volume_usd_24h": 11669472.59,
+    "spread_percent": 0.014
   },
   {
     "coin": "SOFID/USD",
     "price_usd": 0.99973,
-    "volume_usd_24h": 8868315.01,
+    "volume_usd_24h": 8984635.57,
     "spread_percent": 0.005
   },
   {
     "coin": "LTC/USD",
-    "price_usd": 42.32,
-    "volume_usd_24h": 7198307.24,
-    "spread_percent": 0.047
+    "price_usd": 42.48,
+    "volume_usd_24h": 7680475.69,
+    "spread_percent": 0.024
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 389.43,
-    "volume_usd_24h": 4309112.69,
-    "spread_percent": 0.19
+    "price_usd": 384.75,
+    "volume_usd_24h": 5004533.86,
+    "spread_percent": 0.047
   }
 ]
