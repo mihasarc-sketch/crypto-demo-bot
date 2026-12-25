@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 50341.3,
-    "volume_usd_24h": 413317598.82,
+    "price_usd": 49332.1,
+    "volume_usd_24h": 376085370.23,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1597.49,
-    "volume_usd_24h": 103050969.17,
-    "spread_percent": 0.001
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.82371,
-    "volume_usd_24h": 87956038.5,
+    "price_usd": 1568.25,
+    "volume_usd_24h": 85054548.03,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 816.41,
-    "volume_usd_24h": 68293251.48,
-    "spread_percent": 0.031
+    "price_usd": 798.25,
+    "volume_usd_24h": 48947461.26,
+    "spread_percent": 0.058
+  },
+  {
+    "coin": "XRP/USD",
+    "price_usd": 0.80889,
+    "volume_usd_24h": 31043461.8,
+    "spread_percent": 0.006
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 62.08,
-    "volume_usd_24h": 33154329.25,
-    "spread_percent": 0.016
+    "price_usd": 60.8,
+    "volume_usd_24h": 28103355.54,
+    "spread_percent": 0.033
   },
   {
     "coin": "XDG/USD",
-    "price_usd": 0.0508458,
-    "volume_usd_24h": 14965638.48,
-    "spread_percent": 0.037
+    "price_usd": 0.0498371,
+    "volume_usd_24h": 11678193.78,
+    "spread_percent": 0.006
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 69.9,
-    "volume_usd_24h": 11669472.59,
-    "spread_percent": 0.014
-  },
-  {
-    "coin": "SOFID/USD",
-    "price_usd": 0.99973,
-    "volume_usd_24h": 8984635.57,
-    "spread_percent": 0.005
-  },
-  {
-    "coin": "LTC/USD",
-    "price_usd": 42.48,
-    "volume_usd_24h": 7680475.69,
-    "spread_percent": 0.024
+    "price_usd": 68.86,
+    "volume_usd_24h": 8757690.42,
+    "spread_percent": 0.015
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 384.75,
-    "volume_usd_24h": 5004533.86,
-    "spread_percent": 0.047
+    "price_usd": 394.27,
+    "volume_usd_24h": 5794557.86,
+    "spread_percent": 0.008
+  },
+  {
+    "coin": "LTC/USD",
+    "price_usd": 42.17,
+    "volume_usd_24h": 5706322.13,
+    "spread_percent": 0.024
+  },
+  {
+    "coin": "SOFID/USD",
+    "price_usd": 0.99978,
+    "volume_usd_24h": 3602333.59,
+    "spread_percent": 0.005
   }
 ]
