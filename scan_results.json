@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 49841.0,
-    "volume_usd_24h": 378797348.66,
+    "price_usd": 49564.2,
+    "volume_usd_24h": 378683745.63,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1589.19,
-    "volume_usd_24h": 74483292.8,
+    "price_usd": 1572.67,
+    "volume_usd_24h": 79548522.45,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 815.85,
-    "volume_usd_24h": 32828487.06,
-    "spread_percent": 0.022
+    "price_usd": 805.55,
+    "volume_usd_24h": 30093808.54,
+    "spread_percent": 0.045
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 61.35,
-    "volume_usd_24h": 25897141.96,
+    "price_usd": 60.66,
+    "volume_usd_24h": 25147875.24,
     "spread_percent": 0.016
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.81708,
-    "volume_usd_24h": 23508898.82,
-    "spread_percent": 0.015
+    "price_usd": 0.81166,
+    "volume_usd_24h": 23241980.94,
+    "spread_percent": 0.031
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 414.24,
-    "volume_usd_24h": 7611213.81,
-    "spread_percent": 0.077
+    "price_usd": 411.38,
+    "volume_usd_24h": 8044301.88,
+    "spread_percent": 0.056
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 70.1,
-    "volume_usd_24h": 6628134.79,
+    "price_usd": 69.25,
+    "volume_usd_24h": 4883465.95,
     "spread_percent": 0.029
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 42.34,
-    "volume_usd_24h": 3179523.18,
-    "spread_percent": 0.047
+    "coin": "TAO/USD",
+    "price_usd": 175.2111,
+    "volume_usd_24h": 3378772.38,
+    "spread_percent": 0.119
   },
   {
     "coin": "SUI/USD",
-    "price_usd": 0.5862,
-    "volume_usd_24h": 3154541.19,
-    "spread_percent": 0.017
+    "price_usd": 0.5831,
+    "volume_usd_24h": 2943693.52,
+    "spread_percent": 0.034
   },
   {
     "coin": "ALGO/USD",
-    "price_usd": 0.10822,
-    "volume_usd_24h": 3103137.38,
-    "spread_percent": 0.083
+    "price_usd": 0.10781,
+    "volume_usd_24h": 2778790.51,
+    "spread_percent": 0.065
   }
 ]
