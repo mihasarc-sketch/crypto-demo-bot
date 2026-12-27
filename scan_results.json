@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 49388.2,
-    "volume_usd_24h": 216767181.38,
+    "price_usd": 49361.1,
+    "volume_usd_24h": 168085659.73,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1579.23,
-    "volume_usd_24h": 62244267.8,
+    "price_usd": 1580.61,
+    "volume_usd_24h": 48255356.71,
     "spread_percent": 0.001
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.80631,
-    "volume_usd_24h": 16573226.35,
-    "spread_percent": 0.012
+    "price_usd": 0.80272,
+    "volume_usd_24h": 14299588.82,
+    "spread_percent": 0.002
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 807.23,
-    "volume_usd_24h": 13645157.74,
-    "spread_percent": 0.03
+    "price_usd": 804.3,
+    "volume_usd_24h": 12615491.32,
+    "spread_percent": 0.05
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 60.25,
-    "volume_usd_24h": 12285288.56,
+    "price_usd": 59.98,
+    "volume_usd_24h": 10447970.89,
     "spread_percent": 0.017
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 186.8986,
-    "volume_usd_24h": 7318821.24,
-    "spread_percent": 0.109
+    "price_usd": 185.8476,
+    "volume_usd_24h": 7334713.27,
+    "spread_percent": 0.085
   },
   {
     "coin": "XMR/USD",
-    "price_usd": 394.96,
-    "volume_usd_24h": 6849617.15,
-    "spread_percent": 0.068
+    "price_usd": 389.21,
+    "volume_usd_24h": 5055571.62,
+    "spread_percent": 0.026
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 69.66,
-    "volume_usd_24h": 4601398.44,
+    "price_usd": 69.34,
+    "volume_usd_24h": 3730308.81,
     "spread_percent": 0.014
   },
   {
     "coin": "LTC/USD",
-    "price_usd": 42.23,
-    "volume_usd_24h": 2784150.85,
+    "price_usd": 42.08,
+    "volume_usd_24h": 2759131.96,
     "spread_percent": 0.024
   },
   {
     "coin": "SUI/USD",
-    "price_usd": 0.5718,
-    "volume_usd_24h": 2678979.36,
+    "price_usd": 0.5676,
+    "volume_usd_24h": 2423474.57,
     "spread_percent": 0.035
   }
 ]
