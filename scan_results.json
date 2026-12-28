@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 48413.5,
-    "volume_usd_24h": 199629569.35,
+    "price_usd": 48567.3,
+    "volume_usd_24h": 242062587.07,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1557.24,
-    "volume_usd_24h": 53599309.44,
+    "price_usd": 1543.34,
+    "volume_usd_24h": 67620128.82,
     "spread_percent": 0.001
   },
   {
+    "coin": "XRP/USD",
+    "price_usd": 0.75973,
+    "volume_usd_24h": 25279474.74,
+    "spread_percent": 0.008
+  },
+  {
     "coin": "ZEC/USD",
-    "price_usd": 783.87,
-    "volume_usd_24h": 18457129.22,
-    "spread_percent": 0.036
+    "price_usd": 791.44,
+    "volume_usd_24h": 20652077.31,
+    "spread_percent": 0.048
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 59.14,
-    "volume_usd_24h": 17703736.42,
+    "price_usd": 59.02,
+    "volume_usd_24h": 19173008.81,
     "spread_percent": 0.017
   },
   {
-    "coin": "XRP/USD",
-    "price_usd": 0.77961,
-    "volume_usd_24h": 17011996.09,
-    "spread_percent": 0.005
-  },
-  {
     "coin": "HYPE/USD",
-    "price_usd": 68.34,
-    "volume_usd_24h": 5666398.77,
+    "price_usd": 68.29,
+    "volume_usd_24h": 6932953.86,
     "spread_percent": 0.029
   },
   {
-    "coin": "XMR/USD",
-    "price_usd": 386.03,
-    "volume_usd_24h": 5014412.77,
-    "spread_percent": 0.075
+    "coin": "LTC/USD",
+    "price_usd": 39.82,
+    "volume_usd_24h": 6296886.58,
+    "spread_percent": 0.025
   },
   {
     "coin": "XDG/USD",
-    "price_usd": 0.0476331,
-    "volume_usd_24h": 4629912.78,
-    "spread_percent": 0.0
+    "price_usd": 0.0471172,
+    "volume_usd_24h": 6262589.17,
+    "spread_percent": 0.004
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 178.9631,
-    "volume_usd_24h": 4494551.98,
-    "spread_percent": 0.063
+    "price_usd": 174.5242,
+    "volume_usd_24h": 4643264.65,
+    "spread_percent": 0.053
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 41.43,
-    "volume_usd_24h": 3709807.45,
-    "spread_percent": 0.024
+    "coin": "XMR/USD",
+    "price_usd": 389.98,
+    "volume_usd_24h": 4175771.27,
+    "spread_percent": 0.09
   }
 ]
