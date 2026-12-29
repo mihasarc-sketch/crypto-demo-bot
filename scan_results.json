@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 48704.8,
-    "volume_usd_24h": 166092546.93,
+    "price_usd": 48040.7,
+    "volume_usd_24h": 139457674.18,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1559.93,
-    "volume_usd_24h": 48014984.07,
-    "spread_percent": 0.009
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.76111,
-    "volume_usd_24h": 18142754.72,
-    "spread_percent": 0.005
-  },
-  {
-    "coin": "SOL/USD",
-    "price_usd": 59.88,
-    "volume_usd_24h": 16408679.45,
-    "spread_percent": 0.017
+    "price_usd": 1534.29,
+    "volume_usd_24h": 40440060.18,
+    "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 816.21,
-    "volume_usd_24h": 16285265.1,
+    "price_usd": 863.71,
+    "volume_usd_24h": 36700534.14,
+    "spread_percent": 0.037
+  },
+  {
+    "coin": "XRP/USD",
+    "price_usd": 0.74784,
+    "volume_usd_24h": 16815160.86,
     "spread_percent": 0.011
   },
   {
-    "coin": "VVV/USD",
-    "price_usd": 37.978,
-    "volume_usd_24h": 8328266.93,
-    "spread_percent": 0.095
+    "coin": "SOL/USD",
+    "price_usd": 59.18,
+    "volume_usd_24h": 15011701.27,
+    "spread_percent": 0.034
   },
   {
-    "coin": "LTC/USD",
-    "price_usd": 39.89,
-    "volume_usd_24h": 5418127.48,
-    "spread_percent": 0.025
+    "coin": "VVV/USD",
+    "price_usd": 36.361,
+    "volume_usd_24h": 8684522.53,
+    "spread_percent": 0.066
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 68.25,
-    "volume_usd_24h": 4421547.59,
-    "spread_percent": 0.015
+    "price_usd": 65.01,
+    "volume_usd_24h": 8086823.98,
+    "spread_percent": 0.046
+  },
+  {
+    "coin": "ALGO/USD",
+    "price_usd": 0.11505,
+    "volume_usd_24h": 5092976.12,
+    "spread_percent": 0.061
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.2271,
-    "volume_usd_24h": 3821563.94,
-    "spread_percent": 0.022
+    "price_usd": 2.2769,
+    "volume_usd_24h": 4608964.08,
+    "spread_percent": 0.079
   },
   {
-    "coin": "TAO/USD",
-    "price_usd": 176.6484,
-    "volume_usd_24h": 3555313.46,
-    "spread_percent": 0.06
+    "coin": "LTC/USD",
+    "price_usd": 40.09,
+    "volume_usd_24h": 3744182.25,
+    "spread_percent": 0.025
   }
 ]
