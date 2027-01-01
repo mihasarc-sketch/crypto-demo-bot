@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 49049.7,
-    "volume_usd_24h": 399584184.44,
+    "price_usd": 49363.3,
+    "volume_usd_24h": 404691997.96,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1579.09,
-    "volume_usd_24h": 90947713.5,
+    "price_usd": 1599.35,
+    "volume_usd_24h": 99887594.8,
     "spread_percent": 0.001
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 1020.09,
-    "volume_usd_24h": 51242164.07,
-    "spread_percent": 0.045
+    "price_usd": 1013.39,
+    "volume_usd_24h": 48364267.3,
+    "spread_percent": 0.042
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 59.09,
-    "volume_usd_24h": 31171598.37,
-    "spread_percent": 0.017
+    "price_usd": 59.93,
+    "volume_usd_24h": 28859096.17,
+    "spread_percent": 0.033
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.73747,
-    "volume_usd_24h": 22829340.32,
-    "spread_percent": 0.009
+    "price_usd": 0.74103,
+    "volume_usd_24h": 22140444.24,
+    "spread_percent": 0.001
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 69.83,
-    "volume_usd_24h": 13145171.85,
+    "price_usd": 70.14,
+    "volume_usd_24h": 14314912.33,
     "spread_percent": 0.014
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 154.3198,
-    "volume_usd_24h": 11946513.81,
-    "spread_percent": 0.144
+    "price_usd": 152.9805,
+    "volume_usd_24h": 10615391.51,
+    "spread_percent": 0.196
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.5181,
-    "volume_usd_24h": 11883229.4,
-    "spread_percent": 0.032
+    "price_usd": 2.5114,
+    "volume_usd_24h": 9581604.03,
+    "spread_percent": 0.044
   },
   {
-    "coin": "XLM/USD",
-    "price_usd": 0.106597,
-    "volume_usd_24h": 8593096.1,
-    "spread_percent": 0.021
+    "coin": "ADA/USD",
+    "price_usd": 0.124898,
+    "volume_usd_24h": 9008524.85,
+    "spread_percent": 0.075
   },
   {
-    "coin": "STRK/USD",
-    "price_usd": 0.07548,
-    "volume_usd_24h": 7620822.69,
-    "spread_percent": 0.093
+    "coin": "LTC/USD",
+    "price_usd": 39.94,
+    "volume_usd_24h": 7395786.28,
+    "spread_percent": 0.05
   }
 ]
