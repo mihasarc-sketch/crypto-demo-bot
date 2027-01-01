@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 49262.5,
-    "volume_usd_24h": 329066407.53,
+    "price_usd": 47039.7,
+    "volume_usd_24h": 305929330.26,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1622.82,
-    "volume_usd_24h": 54664120.87,
-    "spread_percent": 0.001
+    "price_usd": 1542.98,
+    "volume_usd_24h": 39177400.07,
+    "spread_percent": 0.019
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 1041.82,
-    "volume_usd_24h": 27917583.91,
-    "spread_percent": 0.012
+    "price_usd": 989.48,
+    "volume_usd_24h": 26233285.28,
+    "spread_percent": 0.114
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 61.07,
-    "volume_usd_24h": 16404204.45,
-    "spread_percent": 0.016
+    "price_usd": 58.31,
+    "volume_usd_24h": 18718086.91,
+    "spread_percent": 0.017
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.75337,
-    "volume_usd_24h": 14945907.46,
-    "spread_percent": 0.001
+    "price_usd": 0.72561,
+    "volume_usd_24h": 16120907.76,
+    "spread_percent": 0.022
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.7215,
-    "volume_usd_24h": 9509257.74,
-    "spread_percent": 0.059
-  },
-  {
-    "coin": "ADA/USD",
-    "price_usd": 0.130084,
-    "volume_usd_24h": 9303996.36,
-    "spread_percent": 0.071
+    "price_usd": 2.5819,
+    "volume_usd_24h": 10343216.64,
+    "spread_percent": 0.093
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 73.49,
-    "volume_usd_24h": 8054399.18,
-    "spread_percent": 0.041
-  },
-  {
-    "coin": "LINK/USD",
-    "price_usd": 7.59894,
-    "volume_usd_24h": 5978141.1,
-    "spread_percent": 0.002
+    "price_usd": 70.35,
+    "volume_usd_24h": 6382558.38,
+    "spread_percent": 0.014
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 153.2263,
-    "volume_usd_24h": 4850765.15,
-    "spread_percent": 0.066
+    "price_usd": 143.9442,
+    "volume_usd_24h": 6054033.8,
+    "spread_percent": 0.008
+  },
+  {
+    "coin": "LINK/USD",
+    "price_usd": 7.15927,
+    "volume_usd_24h": 4953061.91,
+    "spread_percent": 0.098
+  },
+  {
+    "coin": "ADA/USD",
+    "price_usd": 0.121828,
+    "volume_usd_24h": 4765054.69,
+    "spread_percent": 0.076
   }
 ]
