@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 47039.7,
-    "volume_usd_24h": 305929330.26,
+    "price_usd": 46879.4,
+    "volume_usd_24h": 251844312.99,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1542.98,
-    "volume_usd_24h": 39177400.07,
-    "spread_percent": 0.019
+    "price_usd": 1525.0,
+    "volume_usd_24h": 65025714.42,
+    "spread_percent": 0.01
   },
   {
     "coin": "ZEC/USD",
-    "price_usd": 989.48,
-    "volume_usd_24h": 26233285.28,
-    "spread_percent": 0.114
+    "price_usd": 905.42,
+    "volume_usd_24h": 30390372.93,
+    "spread_percent": 0.052
   },
   {
     "coin": "SOL/USD",
-    "price_usd": 58.31,
-    "volume_usd_24h": 18718086.91,
-    "spread_percent": 0.017
+    "price_usd": 57.38,
+    "volume_usd_24h": 19049765.7,
+    "spread_percent": 0.035
   },
   {
     "coin": "XRP/USD",
-    "price_usd": 0.72561,
-    "volume_usd_24h": 16120907.76,
-    "spread_percent": 0.022
+    "price_usd": 0.71854,
+    "volume_usd_24h": 16073785.6,
+    "spread_percent": 0.001
   },
   {
     "coin": "NEAR/USD",
-    "price_usd": 2.5819,
-    "volume_usd_24h": 10343216.64,
-    "spread_percent": 0.093
+    "price_usd": 2.4622,
+    "volume_usd_24h": 12352777.52,
+    "spread_percent": 0.053
   },
   {
     "coin": "HYPE/USD",
-    "price_usd": 70.35,
-    "volume_usd_24h": 6382558.38,
-    "spread_percent": 0.014
+    "price_usd": 68.17,
+    "volume_usd_24h": 8967070.41,
+    "spread_percent": 0.029
   },
   {
     "coin": "TAO/USD",
-    "price_usd": 143.9442,
-    "volume_usd_24h": 6054033.8,
-    "spread_percent": 0.008
-  },
-  {
-    "coin": "LINK/USD",
-    "price_usd": 7.15927,
-    "volume_usd_24h": 4953061.91,
-    "spread_percent": 0.098
+    "price_usd": 146.2432,
+    "volume_usd_24h": 6811449.08,
+    "spread_percent": 0.084
   },
   {
     "coin": "ADA/USD",
-    "price_usd": 0.121828,
-    "volume_usd_24h": 4765054.69,
-    "spread_percent": 0.076
+    "price_usd": 0.118976,
+    "volume_usd_24h": 5327115.3,
+    "spread_percent": 0.017
+  },
+  {
+    "coin": "FARTCOIN/USD",
+    "price_usd": 0.06536,
+    "volume_usd_24h": 5209258.48,
+    "spread_percent": 0.122
   }
 ]
