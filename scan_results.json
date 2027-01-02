@@ -1,62 +1,62 @@
 [
   {
     "coin": "XBT/USD",
-    "price_usd": 46879.4,
-    "volume_usd_24h": 251844312.99,
+    "price_usd": 47027.8,
+    "volume_usd_24h": 242241928.17,
     "spread_percent": 0.0
   },
   {
     "coin": "ETH/USD",
-    "price_usd": 1525.0,
-    "volume_usd_24h": 65025714.42,
-    "spread_percent": 0.01
-  },
-  {
-    "coin": "ZEC/USD",
-    "price_usd": 905.42,
-    "volume_usd_24h": 30390372.93,
-    "spread_percent": 0.052
-  },
-  {
-    "coin": "SOL/USD",
-    "price_usd": 57.38,
-    "volume_usd_24h": 19049765.7,
-    "spread_percent": 0.035
-  },
-  {
-    "coin": "XRP/USD",
-    "price_usd": 0.71854,
-    "volume_usd_24h": 16073785.6,
+    "price_usd": 1528.24,
+    "volume_usd_24h": 62962587.7,
     "spread_percent": 0.001
   },
   {
-    "coin": "NEAR/USD",
-    "price_usd": 2.4622,
-    "volume_usd_24h": 12352777.52,
-    "spread_percent": 0.053
+    "coin": "ZEC/USD",
+    "price_usd": 912.36,
+    "volume_usd_24h": 42775184.11,
+    "spread_percent": 0.015
   },
   {
-    "coin": "HYPE/USD",
-    "price_usd": 68.17,
-    "volume_usd_24h": 8967070.41,
-    "spread_percent": 0.029
-  },
-  {
-    "coin": "TAO/USD",
-    "price_usd": 146.2432,
-    "volume_usd_24h": 6811449.08,
-    "spread_percent": 0.084
-  },
-  {
-    "coin": "ADA/USD",
-    "price_usd": 0.118976,
-    "volume_usd_24h": 5327115.3,
+    "coin": "SOL/USD",
+    "price_usd": 57.47,
+    "volume_usd_24h": 19382130.27,
     "spread_percent": 0.017
   },
   {
-    "coin": "FARTCOIN/USD",
-    "price_usd": 0.06536,
-    "volume_usd_24h": 5209258.48,
-    "spread_percent": 0.122
+    "coin": "XRP/USD",
+    "price_usd": 0.72127,
+    "volume_usd_24h": 15676060.01,
+    "spread_percent": 0.003
+  },
+  {
+    "coin": "HYPE/USD",
+    "price_usd": 67.92,
+    "volume_usd_24h": 14003868.52,
+    "spread_percent": 0.015
+  },
+  {
+    "coin": "NEAR/USD",
+    "price_usd": 2.4528,
+    "volume_usd_24h": 11601549.31,
+    "spread_percent": 0.049
+  },
+  {
+    "coin": "TAO/USD",
+    "price_usd": 143.6602,
+    "volume_usd_24h": 6876265.91,
+    "spread_percent": 0.063
+  },
+  {
+    "coin": "VVV/USD",
+    "price_usd": 35.832,
+    "volume_usd_24h": 6301195.51,
+    "spread_percent": 0.067
+  },
+  {
+    "coin": "ADA/USD",
+    "price_usd": 0.118328,
+    "volume_usd_24h": 5183500.47,
+    "spread_percent": 0.073
   }
 ]
